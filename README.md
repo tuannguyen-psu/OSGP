@@ -43,8 +43,8 @@ OSGP/
 ├── train_mpi_sgp.py        # SGP-based decentralized training
 ├── train_mpi.py            # Decentralized training framework
 ├── graph_manager.py        # Communication graph algorithm (baselines and OSGP)
-├── graph_random.py         # Random network topology graph
-├── graph_roofnet.py        # Roofnet network topology graph  
+├── graph_random.py         # detailed information of OSGP algorithm under RG graph  
+├── graph_roofnet.py        # detailed information of OSGP algorithm under Roofnet graph  
 ├── communicator.py         # Communication and parameter mixing
 ├── comm_helpers.py         # Communication utilities 
 ├── sparsifier.py           # Communication graph sparsification
