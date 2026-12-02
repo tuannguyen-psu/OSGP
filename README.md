@@ -116,25 +116,25 @@ Beyond the implementation of OSGP, this repository provides a flexible and exten
 
 The framework supports:
 
-**Decentralized optimization**: Multiple decentralized learning algorithms and communication topology optimization methods.
+- **Decentralized optimization**: Multiple decentralized learning algorithms and communication topology optimization methods.
 
-**Network topologies**: Real-world and synthetic networks with configurable network sizes and directed or undirected communication graphs.
+- **Network topologies**: Real-world and synthetic networks with configurable network sizes and directed or undirected communication graphs.
 
-**Communication mechanisms**: Symmetric and asymmetric parameter sharing, graph sparsification, mixing matrix construction, and interference-aware transmission scheduling.
+- **Communication mechanisms**: Symmetric and asymmetric parameter sharing, graph sparsification, mixing matrix construction, and interference-aware transmission scheduling.
 
-**Models and datasets**: Multiple neural network architectures and benchmark datasets, with an extensible interface for integrating new models and datasets.
+- **Models and datasets**: Multiple neural network architectures and benchmark datasets, with an extensible interface for integrating new models and datasets.
 
-**Data heterogeneity**: IID and non-IID data partitioning with configurable levels of statistical heterogeneity.
+- **Data heterogeneity**: IID and non-IID data partitioning with configurable levels of statistical heterogeneity.
 
-**Training configurations**: Configurable learning rates, momentum, local mini-batch sizes, training epochs, and communication parameters.
+- **Training configurations**: Configurable learning rates, momentum, local mini-batch sizes, training epochs, and communication parameters.
 
-**Distributed training**: MPI-based decentralized training with a configurable number of learning nodes.
+- **Distributed training**: MPI-based decentralized training with a configurable number of learning nodes.
 
-**Wireless network conditions**: Communication cost analysis under both ideal and unreliable wireless transmissions.
+- **Wireless network conditions**: Communication cost analysis under both ideal and unreliable wireless transmissions.
 
-**Performance evaluation**: Training and testing accuracy, loss, computation time, communication time, and communication overhead.
+- **Performance evaluation**: Training and testing accuracy, loss, computation time, communication time, and communication overhead.
 
-**Experiment reproducibility**: Random seed management, model checkpointing, training resumption, and automated experiment logging.
+- **Experiment reproducibility**: Random seed management, model checkpointing, training resumption, and automated experiment logging.
 
 The architecture could be adapted to integrate new learning algorithms, optimizers, model architectures, network topologies, and communication protocols, facilitating systematic evaluation of decentralized learning under diverse computational, statistical, and communication settings.
 
