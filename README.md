@@ -110,16 +110,33 @@ Replace the placeholders with the desired experimental configuration.
 | `--noniid` | Enable non-IID data distribution |
 | `--k` | Topology design parameter |
 
-## 5. Experimental Evaluation
+## 5. Framework Capabilities
 
-We provide an experimental framework for evaluating communication-efficient decentralized learning under various network topologies and learning configurations, including:
+Beyond the implementation of OSGP, this repository provides a flexible and extensible research framework for decentralized deep learning, distributed learning, and communication-efficient algorithm design.
 
-- **Real-world network topologies:** Roofnet.
-- **Synthetic network topologies:** Randomly generated communication graphs.
-- **Data distributions:** IID and non-IID settings.
-- **Wireless communication conditions:** Ideal and unreliable wireless communications.
+The framework supports:
 
-The framework supports comparative evaluation of OSGP and baseline methods in terms of convergence time, communication overhead, and model accuracy.
+**Decentralized optimization**: Multiple decentralized learning algorithms and communication topology optimization methods.
+
+**Network topologies**: Real-world and synthetic networks with configurable network sizes and directed or undirected communication graphs.
+
+**Communication mechanisms**: Symmetric and asymmetric parameter sharing, graph sparsification, mixing matrix construction, and interference-aware transmission scheduling.
+
+**Models and datasets**: Multiple neural network architectures and benchmark datasets, with an extensible interface for integrating new models and datasets.
+
+**Data heterogeneity**: IID and non-IID data partitioning with configurable levels of statistical heterogeneity.
+
+**Training configurations**: Configurable learning rates, momentum, local mini-batch sizes, training epochs, and communication parameters.
+
+**Distributed training**: MPI-based decentralized training with a configurable number of learning nodes.
+
+**Wireless network conditions**: Communication cost analysis under both ideal and unreliable wireless transmissions.
+
+**Performance evaluation**: Training and testing accuracy, loss, computation time, communication time, and communication overhead.
+
+**Experiment reproducibility**: Random seed management, model checkpointing, training resumption, and automated experiment logging.
+
+The architecture could be adapted to integrate new learning algorithms, optimizers, model architectures, network topologies, and communication protocols, facilitating systematic evaluation of decentralized learning under diverse computational, statistical, and communication settings.
 
 ## 6. Citation
 
